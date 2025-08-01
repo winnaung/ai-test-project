@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.irrahub.duhd.mainapi.repository.BuildingTypeRepositoryUnitTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.629 s - in com.irrahub.duhd.mainapi.repository.BuildingTypeRepositoryUnitTest

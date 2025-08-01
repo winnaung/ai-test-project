@@ -1,0 +1,5 @@
+com/irrahub/duhd/mainapi/repository/BuildingTypeRepositoryIntegrationTest.class
+com/irrahub/duhd/mainapi/repository/BuildingTypeRepositoryUnitTest.class
+com/irrahub/duhd/mainapi/initialize/BuildingTypeInitializer.class
+com/irrahub/duhd/mainapi/initialize/BuildingTypeTestDataFactory.class
+com/irrahub/duhd/mainapi/DuhdApplicationTests.class

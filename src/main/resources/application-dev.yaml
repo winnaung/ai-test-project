@@ -1,0 +1,45 @@
+# Dev profile (activated with -Dspring.profiles.active=dev)
+spring:
+  webflux:
+    base-path: /api/v1
+  r2dbc:
+    url: ${DB_URL}  # r2dbc:postgresql://localhost:5432/building_db
+    username: ${DB_USER}
+    password: ${DB_PASSWORD:}  # Never hardcode passwords!
+    pool:
+      initial-size: 5
+      max-size: 10
+      max-idle-time: 30m
+external-services:
+  api:
+    base-url: ${BASE_URL_DEV}
+    timeout-ms: 5000  # Timeout in milliseconds
+logging:
+  level:
+    root: INFO
+    org:
+      springframework:
+        web:
+          reactive: DEBUG
+    reactor:
+      util: DEBUG
+      netty: DEBUG
+      core:
+        publisher: DEBUG
+    com:
+      irrahub:
+        duhd:
+          mainapi: INFO
+
+server:
+  port: 8080
+  error:
+    include-message: always
+    include-stacktrace: always
+    include-binding-errors: always
+    include-exception: true 
+  compression:
+    enabled: true
+    mime-types: application/json      
+    min-response-size: 1024  # Minimum response size to compress
+  

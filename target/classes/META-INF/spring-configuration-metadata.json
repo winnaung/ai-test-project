@@ -1,0 +1,39 @@
+{
+  "properties": [
+    {
+      "name": "app.auth.token-expiry-seconds",
+      "type": "java.lang.Integer",
+      "description": "Token expiration time in seconds."
+    },
+    {
+      "name": "app.auth.secret-key",
+      "type": "java.lang.String",
+      "description": "Secret key for JWT signing."
+    },
+    {
+      "name": "app.api.base-url",
+      "type": "java.lang.String",
+      "description": "Base URL for external API."
+    },
+    {
+      "name": "app.api.timeout-ms",
+      "type": "java.lang.Integer",
+      "description": "API timeout in milliseconds."
+    },
+    {
+      "name": "external-services.api.base-url",
+      "type": "java.lang.String",
+      "description": "A description for 'external-services.api.base-url'"
+    },
+    {
+      "name": "external-services.api.timeout-ms",
+      "type": "java.lang.Integer",
+      "description": "Timeout for external API calls in milliseconds."
+    },
+    {
+      "name": "external-services.api.retry-attempts",
+      "type": "java.lang.Integer",
+      "description": "Number of retry attempts for external API calls."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# ===== COMMON CONFIG (shared across all profiles) =====
+spring:
+  application:
+    name: duhd  # App name (used in logs, metrics)
+  data:
+    r2dbc:
+      repositories:
+        enabled: true
+  transaction:
+    default-timeout: 30s
+    rollback-on-commit-failure: true  
+  config:
+    activate:
+      on-profile: dev
+  main:
+    web-application-type: reactive
+  # Activate specific profile on startup (override via CLI/env)
+  profiles:
+    active: dev  # Default profile (use 'prod' in production)
+  web:
+    resources:
+      add-mappings: false  # Disable default static resource handling
+      
+# Custom app properties (type-safe with @ConfigurationProperties)
+app:
+  auth:
+    token-expiry-seconds: 3600  # 1 hour
+    secret-key: ${AUTH_SECRET}  # Env var preferred
+
+# Logging (adjust per profile)
+logging:
+  level:
+    root: INFO
+    org:
+      springframework:
+        web: DEBUG  # Debug only in dev
+      com:
+        irrahub:
+          duhd:
+            mainapi: DEBUG
+

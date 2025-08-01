@@ -1,0 +1,30 @@
+# Production profile (activated in cloud/env)
+spring:
+  r2dbc:
+    url: ${PROD_DB_URL}
+    username: ${PROD_DB_USER}
+    password: ${PROD_DB_PASSWORD}
+    pool:
+      initial-size: 10
+      max-size: 20
+      max-idle-time: 60m
+external-services:
+  api:
+    base-url: ${BASE_URL_PROD}
+    timeout-ms: 5000  # Timeout in milliseconds
+logging:
+  level:
+    root: WARN
+    org:
+      springframework:
+        data: WARN
+    com:
+      irrahub:
+        duhd:
+          mainapi: INFO
+
+server:
+  port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json,application/xml,text/html,text/xml,text/plain
